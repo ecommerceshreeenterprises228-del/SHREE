@@ -1,0 +1,51 @@
+# Git ignore for todo-app
+
+# OS files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor
+.vscode/
+.idea/
+.sublime-project
+.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Node and package managers
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Build files
+/dist
+/build
+/out
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+.temp/
+
+# Logs
+logs/
+*.log
+
+# Dependencies
+bower_components/
+
+# System specific
+.AppleDouble
+.LSOverride
+.TemporaryItems
+._*
